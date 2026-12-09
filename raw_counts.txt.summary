@@ -1,0 +1,15 @@
+Status	2cells_1_Aligned.sortedByCoord.out.bam	2cells_2_Aligned.sortedByCoord.out.bam	6h_1_Aligned.sortedByCoord.out.bam	6h_2_Aligned.sortedByCoord.out.bam
+Assigned	19547	19461	15513	15230
+Unassigned_Unmapped	0	0	0	0
+Unassigned_Read_Type	0	0	0	0
+Unassigned_Singleton	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0
+Unassigned_Chimera	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0
+Unassigned_Duplicate	0	0	0	0
+Unassigned_MultiMapping	3129	3182	3985	3902
+Unassigned_Secondary	0	0	0	0
+Unassigned_NonSplit	0	0	0	0
+Unassigned_NoFeatures	3437	3342	6961	6928
+Unassigned_Overlapping_Length	0	0	0	0
+Unassigned_Ambiguity	67	59	122	145

@@ -1,0 +1,14 @@
+*_fastqc.html
+
+*_SJ.out.tab
+*_Log.out
+*_Log.progress.out
+
+*.fa
+*.gtf
+star_index/
+
+*.bam
+
+*.fq
+*.zip
